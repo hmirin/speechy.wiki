@@ -1,4 +1,5 @@
 - Striked items are released already.
+- For feature request, please file an issue.
 
 ## near-term goal
 
